@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleDisplayName</key>
+    <string>AudioRec</string>
+    <key>CFBundleExecutable</key>
+    <string>AudioRec</string>
+    <key>CFBundleIdentifier</key>
+    <string>fr.audiorec.app</string>
+    <key>CFBundleIconFile</key>
+    <string>AudioRecIcon.icns</string>
+    <key>CFBundleInfoDictionaryVersion</key>
+    <string>6.0</string>
+    <key>CFBundleName</key>
+    <string>AudioRec</string>
+    <key>CFBundlePackageType</key>
+    <string>APPL</string>
+    <key>CFBundleShortVersionString</key>
+    <string>1.1</string>
+    <key>CFBundleVersion</key>
+    <string>6</string>
+    <key>LSMinimumSystemVersion</key>
+    <string>13.0</string>
+    <key>NSHighResolutionCapable</key>
+    <true/>
+    <key>NSScreenCaptureUsageDescription</key>
+    <string>AudioRec needs this permission to record your Mac's system audio directly.</string>
+    <key>NSAudioCaptureUsageDescription</key>
+    <string>AudioRec needs this permission to record your Mac's system audio directly.</string>
+</dict>
+</plist>

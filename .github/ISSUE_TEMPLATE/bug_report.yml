@@ -1,0 +1,38 @@
+name: Bug report
+description: Report a reproducible problem with AudioRec
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: Thanks for reporting a problem. This is a personal project, so responses and fixes are not guaranteed.
+  - type: checkboxes
+    attributes:
+      label: Before submitting
+      options:
+        - label: I searched existing issues for duplicates.
+          required: true
+        - label: I removed private information from this report.
+          required: true
+  - type: input
+    attributes:
+      label: macOS version
+      placeholder: macOS 15.1
+    validations:
+      required: true
+  - type: input
+    attributes:
+      label: Mac model and architecture
+      placeholder: MacBook Pro, Apple silicon
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: What happened?
+      description: Include clear reproduction steps and what you expected instead.
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Additional context
+      description: Add relevant logs or screenshots after checking them for private information.
