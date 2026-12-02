@@ -51,4 +51,6 @@ AudioRec is a personal project. Bug reports and thoughtful suggestions are welco
 
 ## License
 
-No open-source license is currently granted. Unless explicitly stated otherwise, all rights are reserved by the copyright holder. You may view and fork the repository through GitHub under GitHub's Terms of Service, but you may not otherwise copy, modify, or distribute the code.
+Copyright © 2026 David ROGE.
+
+AudioRec is free software licensed under the [GNU General Public License, version 3](LICENSE). You may use, study, modify, and redistribute it under the terms of that license.

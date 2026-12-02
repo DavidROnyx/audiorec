@@ -25,7 +25,7 @@ If you decide to submit a pull request:
 4. Update documentation when behavior changes.
 5. Confirm that you have the right to contribute the submitted material.
 
-By submitting a contribution, you agree that the project owner may use it as part of this repository. Because the project currently has no open-source license, acceptance of a contribution does not grant broader rights to the repository's code.
+By submitting a contribution, you agree to license it under the GNU General Public License, version 3, so that it can be distributed as part of this project.
 
 ## Conduct
 
